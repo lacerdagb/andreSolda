@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soldador Profissional | MIG/MAG, TIG e Eletrodo | [Seu Nome Aqui]</title>
+    <meta name="description" content="Soldador especializado em MIG/MAG, TIG e Eletrodo Revestido. Qualidade, segurança e precisão técnica para indústrias e projetos metálicos. Veja meu currículo online.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #F97316; /* Laranja Industrial */
+            --secondary-color: #0F172A; /* Azul Escuro Carbono */
+            --accent-color: #334155; /* Cinza Metálico */
+            --text-color: #F8FAFC;
+            --bg-light: #F1F5F9;
+            --heading-font: 'Oswald', sans-serif;
+            --body-font: 'Inter', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--body-font); line-height: 1.6; color: #334155; background-color: var(--bg-light); }
+        .container { max-width: 1000px; margin: auto; padding: 0 25px; }
+        
+        /* --- Typography --- */
+        h1, h2, h3 { font-family: var(--heading-font); text-transform: uppercase; letter-spacing: 1px; }
+        h2 { font-size: 2.5rem; color: var(--secondary-color); margin-bottom: 2rem; position: relative; }
+        h2::after { content: ''; display: block; width: 60px; height: 4px; background: var(--primary-color); margin-top: 5px; }
+
+        /* --- Hero Section --- */
+        .hero { 
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), 
+                        url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=2070&auto=format&fit=crop') center center/cover;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            color: var(--text-color);
+            text-align: center;
+        }
+        .hero-content h1 { font-size: 4rem; font-weight: 800; line-height: 1.1; margin-bottom: 1rem; }
+        .hero-content h1 span { color: var(--primary-color); }
+        .hero-content p { font-size: 1.5rem; font-weight: 500; color: #CBD5E1; margin-bottom: 2rem; }
+        .specialties { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-bottom: 30px; }
+        .badge { background: rgba(249, 115, 22, 0.2); border: 1px solid var(--primary-color); padding: 5px 15px; border-radius: 4px; font-weight: 600; color: var(--primary-color); font-size: 0.9rem; }
+
+        /* --- Buttons --- */
+        .btn-main { display: inline-block; background: var(--primary-color); color: white; padding: 18px 40px; text-decoration: none; font-weight: 700; border-radius: 4px; transition: 0.3s; font-family: var(--heading-font); font-size: 1.1rem; border: none; cursor: pointer; }
+        .btn-main:hover { background: #ea580c; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(249, 115, 22, 0.3); }
+
+        /* --- Sections General --- */
+        section { padding: 80px 0; }
+        .white-bg { background: white; }
+
+        /* --- About Section --- */
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .about-text p { margin-bottom: 1.5rem; font-size: 1.1rem; }
+        .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .stat-card { background: var(--bg-light); padding: 20px; border-radius: 8px; text-align: center; border-left: 4px solid var(--primary-color); }
+        .stat-card i { font-size: 2rem; color: var(--secondary-color); margin-bottom: 10px; }
+
+        /* --- Skills Section --- */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .skill-card { background: var(--secondary-color); color: white; padding: 30px; border-radius: 8px; transition: 0.3s; }
+        .skill-card:hover { transform: scale(1.02); }
+        .skill-card i { font-size: 2.5rem; color: var(--primary-color); margin-bottom: 20px; }
+        .skill-card h3 { margin-bottom: 10px; }
+        .skill-card p { font-size: 0.9rem; color: #94A3B8; }
+
+        /* --- Timeline (Education & Experience) --- */
+        .timeline { margin-top: 30px; border-left: 2px solid #E2E8F0; padding-left: 30px; position: relative; }
+        .timeline-item { position: relative; margin-bottom: 40px; }
+        .timeline-item::before { content: ''; position: absolute; left: -41px; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--primary-color); border: 4px solid white; }
+        .timeline-item h3 { color: var(--secondary-color); font-size: 1.3rem; }
+        .timeline-date { color: var(--primary-color); font-weight: 700; font-size: 0.9rem; }
+        .timeline-place { font-weight: 600; color: #64748B; display: block; margin-bottom: 10px; }
+
+        /* --- Contact Section --- */
+        .contact-card { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 15px 30px rgba(0,0,0,0.05); text-align: center; }
+        .contact-info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin: 40px 0; }
+        .info-box i { font-size: 2rem; color: var(--primary-color); margin-bottom: 10px; }
+        .info-box a { text-decoration: none; color: inherit; font-weight: 600; }
+
+        /* --- Final CTA Area --- */
+        .final-cta { background: var(--secondary-color); color: white; text-align: center; padding: 60px 0; }
+        .whatsapp-btn { background: #25D366; color: white; }
+        .whatsapp-btn:hover { background: #1eb954; }
+
+        /* --- Footer --- */
+        footer { padding: 30px; text-align: center; background: #0F172A; color: #64748B; font-size: 0.9rem; border-top: 1px solid #1E293B; }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.8rem; }
+            .about-grid { grid-template-columns: 1fr; }
+            h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="badge">DISPONÍVEL PARA NOVOS PROJETOS</div>
+            <h1>[SEU NOME COMPLETO]</h1>
+            <p>Soldador Especialista em Alta Performance</p>
+            <div class="specialties">
+                <span class="badge">MIG/MAG</span>
+                <span class="badge">TIG</span>
+                <span class="badge">ELETRODO REVESTIDO</span>
+            </div>
+            <a href="#contato" class="btn-main">BAIXAR CURRÍCULO / CONTATO</a>
+        </div>
+    </header>
+
+    <section id="sobre" class="white-bg">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Sobre <span>Mim</span></h2>
+                    <p>Profissional com sólida experiência em processos de soldagem industrial, focado na entrega de cordões de solda com máxima estanqueidade, resistência e acabamento superior.</p>
+                    <p>Comprometido com as normas de segurança (EPIs e EPCs) e rigoroso cumprimento de prazos. Busco constantemente a perfeição técnica em cada junta soldada.</p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <p>Segurança 100%</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-award"></i>
+                            <p>Qualidade Técnica</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?q=80&w=1974&auto=format&fit=crop" alt="Soldagem profissional" style="width: 100%; border-radius: 12px; border-bottom: 8px solid var(--primary-color);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades">
+        <div class="container">
+            <h2>Habilidades <span>Técnicas</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-solid fa-fire-burner"></i>
+                    <h3>Solda MIG/MAG</h3>
+                    <p>Experiência em soldagem de estruturas metálicas pesadas e chaparias finas com excelente produtividade.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <h3>Eletrodo Revestido</h3>
+                    <p>Domínio em soldas de manutenção, tubulações e montagens externas sob diversas condições climáticas.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <h3>Solda TIG</h3>
+                    <p>Especialidade em acabamentos de alta precisão, soldas em aço inox e ligas especiais com foco em estética e pureza.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-compass-drafting"></i>
+                    <h3>Desenho Técnico</h3>
+                    <p>Leitura e interpretação de projetos, simbologias de soldagem e metrologia básica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="white-bg">
+        <div class="container">
+            <div class="about-grid" style="align-items: flex-start;">
+                <div>
+                    <h2>Formação <span>e Cursos</span></h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">20XX - 20XX</span>
+                            <h3>Soldador Especialista</h3>
+                            <span class="timeline-place">SENAI / Firjan</span>
+                            <p>Qualificação completa nos processos MIG/MAG e TIG, com foco em normas AWS e segurança do trabalho.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">20XX</span>
+                            <h3>Segurança em Soldagem (NR-18/NR-34)</h3>
+                            <span class="timeline-place">Instituição de Ensino</span>
+                            <p>Certificação em normas de segurança para trabalho a quente e espaços confinados.</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2>Experiência <span>Profissional</span></h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">20XX - Atualmente</span>
+                            <h3>Soldador Pleno</h3>
+                            <span class="timeline-place">Indústria Metalúrgica X</span>
+                            <p>Responsável pela soldagem de chassis, tubulações de alta pressão e inspeção visual de soldas pós-processo.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">20XX - 20XX</span>
+                            <h3>Auxiliar de Serralheria</h3>
+                            <span class="timeline-place">Serralheria Modelo</span>
+                            <p>Preparação de materiais, corte, dobra e ponteamento de estruturas metálicas leves.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <div class="contact-card">
+                <h2>Vamos falar sobre seu <span>Projeto?</span></h2>
+                <p>Estou disponível para contratações CLT, projetos temporários ou consultorias técnicas.</p>
+                
+                <div class="contact-info-grid">
+                    <div class="info-box">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <h4>WhatsApp</h4>
+                        <a href="https://wa.me/5521999999999" target="_blank">(21) 99999-9999</a>
+                    </div>
+                    <div class="info-box">
+                        <i class="fa-solid fa-envelope"></i>
+                        <h4>E-mail</h4>
+                        <a href="mailto:seuemail@exemplo.com">seuemail@exemplo.com</a>
+                    </div>
+                    <div class="info-box">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h4>Localização</h4>
+                        <p>Cidade - Estado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="final-cta">
+        <div class="container">
+            <h3>Precisa de um soldador de confiança agora?</h3>
+            <p style="margin-bottom: 25px;">Clique no botão abaixo para iniciarmos uma conversa imediata pelo WhatsApp.</p>
+            <a href="https://wa.me/5521999999999?text=Olá!%20Vi%20seu%20site%20e%20gostaria%20de%20falar%20sobre%20uma%20vaga/serviço." target="_blank" class="btn-main whatsapp-btn">
+                <i class="fa-brands fa-whatsapp"></i> CHAMAR NO WHATSAPP
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 [Seu Nome]. Todos os direitos reservados. | Soldador Profissional</p>
+        </div>
+    </footer>
+
+</body>
+</html>
